@@ -1,0 +1,97 @@
+@insert[stdio.set]
+@insert[stdlib.set]
+
+!! This is the Bhasha programming language !!
+!* It uses Bengali syntax structure
+for a unique programming experience *!
+
+kaj : int math_kaj (int x, dbl y)
+==>
+   ferot x #
+<==
+
+shuru_kaj :
+==>
+   !! Variable declaration !!
+   var : int a #
+   var : int b, c #
+   var : char letter #
+   letter = 'B' #
+   var : string name #
+   name = "Bhasha" #
+   
+   a = 10 #
+   b = 20 #
+   c = a jog b #
+   
+   !! Print output !!
+   dekhao("Bhasha Language Started") #
+   dekhao("Sum is: " @c) #
+   
+   !! Arithmetic operations !!
+   c = b biyog a #
+   c = a gun b #
+   c = b vag a #
+   c = b mod a #
+   
+   !! Math functions including new ones !!
+   var : int r = random(1, 100) #
+   dekhao("Random number: " @r) #
+   
+   var : int negative = 0 biyog 50 #
+   var : int positive = abs(negative) #
+   dekhao("Absolute value: " @positive) #
+   
+   var : int p = pow(2, 3) #
+   
+   !! Conditional statements !!
+   jodi [a < b]
+   {
+      dekhao("a is less than b") #
+   }
+   othoba_jodi [a == b]
+   {
+      dekhao("a is equal to b") #
+   }
+   nahole
+   {
+      dekhao("a is greater than b") #
+   }
+   
+   !! Loops !!
+   var : int i #
+   ghuro [i = 1 : i <= 3 : i++]
+   {
+      dekhao("Looping: " @i) #
+   }
+   
+   var : int j = 0 #
+   jotokhon [j < 3]
+   {
+      j++ #
+      dekhao("While looping: " @j) #
+   }
+   
+   !! Switch Case !!
+   bikolpo [2]
+   {
+      man 1 :
+      {
+         dekhao("Case 1") #
+         thamo #
+      }
+      man 2 :
+      {
+         dekhao("Case 2 Matched") #
+         thamo #
+      }
+      dewa :
+      {
+         dekhao("Default Case") #
+      }
+   }
+   
+   !! Function calling !!
+   dak math_kaj (a, b) #
+
+<==
